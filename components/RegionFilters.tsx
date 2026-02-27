@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
-import { Globe, BookOpen, Building2, MapPin, ChevronDown, FilterIcon } from "lucide-react";
+import { Globe, Building2, MapPin, ChevronDown, FilterIcon, Map } from "lucide-react";
 
 import { AllData } from "@/types/region";
 
@@ -65,7 +65,7 @@ export default function RegionFilters() {
           </label>
           <div className="relative">
              <div className="absolute left-3 top-3.5 text-slate-400">
-               <BookOpen size={16} />
+               <Map size={16} />
              </div>
              <select
                name="province"
